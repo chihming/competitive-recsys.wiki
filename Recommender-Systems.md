@@ -2,7 +2,7 @@
 Recommender System (RecSys) generally refers to the solutions that seeks to predict users' preference on given items. For example, in e-commerce sites, RecSys shows the products which the users would like to buy. In streaming services, RecSys displays the videos which could attract the users' interest. In search engines, RecSys helps rank the pages according to users' need. They are all RecSys and literally everywhere in our daily life.
 
 ## Collaborative Filtering (CF)
-To dig out each user's preference, the mainstream approach is to adopt the so-called Collaborative Filtering (CF). CF can be deemed a high-level concept that inference an individual user preference by utilizing enormous users' behavior. Hence, almost all the developed algorithms belong to CF method. The major differences are how the algorithm models such enormous users' behavior. In this work, we compile a basic taxonomy of the surveyed CF models.
+To dig out each user's preference, the mainstream approach is to adopt the so-called Collaborative Filtering (CF). CF can be deemed a high-level concept that inference an individual user preference by utilizing enormous users' behavior. Concretely, to the best of our knowledge, we consider that almost all the developed algorithms belong to CF method. The major differences among them are how the algorithm models the enormous users' behavior, and then to benefit the recommendations. In this work, we compile a basic taxonomy of the surveyed CF models. Precisely, this work focuses on investigating the embedding-based approaches which directly embed the users and items in vector representations while remains other work in discussion section.
 
 ## RecSys Algorithms
 * Statistical CF
